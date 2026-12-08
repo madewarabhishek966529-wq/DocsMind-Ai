@@ -1,0 +1,1 @@
+{"name":"documind-ai-offline","version":"0.1.0","description":"Offline AI document organizer and PDF maker","main":"electron/main.cjs","scripts":{"start":"electron ."},"devDependencies":{"electron":"^34.0.0"}}

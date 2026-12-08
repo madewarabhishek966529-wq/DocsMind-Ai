@@ -1,0 +1,1 @@
+Place a compatible GGUF instruction model in this folder. Model weights are not bundled because they are large and have individual licensing terms. Set DOCUMIND_MODEL_PATH to the full path before launching.
